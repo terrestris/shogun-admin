@@ -80,7 +80,7 @@ jobs:
           fi
 
       - name: Jest Coverage Comment 💬
-        uses: MishaKav/jest-coverage-comment@f60ef1424e21d4c96b96db6308591f91f2bf4f60 # main
+        uses: MishaKav/jest-coverage-comment@427d714a2f6804b81952684c3395b50af3abf654 # main
         with:
           hide-comment: false
           create-new-comment: false
