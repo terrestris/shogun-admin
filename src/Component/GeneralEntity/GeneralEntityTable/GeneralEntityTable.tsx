@@ -26,6 +26,7 @@ import TranslationUtil from '../../../Util/TranslationUtil';
 import DisplayField from '../../FormField/DisplayField/DisplayField';
 import LinkField from '../../FormField/LinkField/LinkField';
 import VerifyProviderDetailsField from '../../FormField/VerifyProviderDetailsField/VerifyProviderDetailsField';
+import YesOrNoField from '../../FormField/YesOrNoField/YesOrNoField';
 
 import LayerPreview from '../../LayerPreview/LayerPreview';
 
@@ -172,6 +173,16 @@ export function GeneralEntityTable<T extends BaseEntity>({
       );
     }
 
+    if (cellRendererName === 'YesOrNoCell') {
+      return (
+        <YesOrNoField
+          showIcons
+          iconsOnly
+          value={displayValue}
+        />
+      );
+    }
+
     if (cellRendererName === 'LayerPreviewCell') {
       if (!isLayerType(record)) {
         return undefined;
@@ -234,22 +245,26 @@ export function GeneralEntityTable<T extends BaseEntity>({
         } = copyCfg;
 
         let columnDef: ColumnType<T> = copyCfg as ColumnType<T>;
-        if (!_isEmpty(sortConfig) && sortConfig.isSortable) {
+        if (!_isEmpty(sortConfig) && sortConfig.isSortable && !Array.isArray(copyCfg?.dataIndex)) {
           columnDef = {
             ...columnDef,
             sorter: columnDef.dataIndex === 'name' ? TableUtil.getSorter('name') : true,
             defaultSortOrder: columnDef.dataIndex === 'name' ? 'ascend' : sortConfig.sortOrder
           };
         }
-        const dataIndex = copyCfg?.dataIndex?.toString();
+
+        const dataIndexMapped = Array.isArray(copyCfg?.dataIndex) ?
+          copyCfg?.dataIndex.map(v => `${v}`) :
+          `${copyCfg?.dataIndex}`;
         if (!_isEmpty(filterConfig) && filterConfig.isFilterable) {
           columnDef = {
             ...columnDef,
-            ...TableUtil.getColumnSearchProps(dataIndex!)
+            ...TableUtil.getColumnSearchProps(dataIndexMapped)
           } as any;
         }
-        const mapping = tableConfig.dataMapping?.[dataIndex!];
         if (!_isEmpty(cellRenderComponentName)) {
+          const dataIndexStr = copyCfg?.dataIndex?.toString();
+          const mapping = tableConfig.dataMapping?.[dataIndexStr!];
           columnDef = {
             ...columnDef,
             render: getRenderer(cellRenderComponentName!, cellRenderComponentProps, mapping)

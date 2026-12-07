@@ -48,5 +48,27 @@ describe('<YesOrNoField />', () => {
     expect(screen.getByText('YesOrNoField.no')).toBeVisible();
     expect(screen.getByRole('img')).toHaveClass('anticon-close');
   });
+
+  it('renders only a labelled icon if iconsOnly is set', async () => {
+    const { container, rerender } = render(
+      <YesOrNoField
+        iconsOnly
+        value={true}
+      />);
+
+    expect(container.querySelector('.yn-text')).toBeNull();
+    expect(screen.getByRole('img')).toHaveClass('anticon-check');
+    expect(screen.getByLabelText('YesOrNoField.yes')).toBeVisible();
+
+    rerender(
+      <YesOrNoField
+        iconsOnly
+        value={false}
+      />);
+
+    expect(container.querySelector('.yn-text')).toBeNull();
+    expect(screen.getByRole('img')).toHaveClass('anticon-close');
+    expect(screen.getByLabelText('YesOrNoField.no')).toBeVisible();
+  });
 });
 
