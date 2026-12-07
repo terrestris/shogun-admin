@@ -25,6 +25,7 @@ module.exports = {
     '^maplibre-gl/dist/maplibre-gl-worker\\.mjs$': '<rootDir>/test/__mocks__/fileMock.js',
     '\\.(jpg|jpeg|png|gif|eot|otf|webp|svg|ttf|woff|woff2|mp4|webm|wav|mp3|m4a|aac|oga)$': '<rootDir>/test/__mocks__/fileMock.js',
     '\\.(css|less|scss)$': '<rootDir>/test/__mocks__/styleMock.js',
+    '^monaco-editor$': '<rootDir>/test/__mocks__/monacoEditorMock.js',
     'shogunApplicationConfig': '<rootDir>/assets/fallbackConfig.js'
   },
   modulePathIgnorePatterns: [
