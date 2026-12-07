@@ -335,8 +335,8 @@ export const GeneralEntityForm: React.FC<GeneralEntityFormProps> = ({
     let formDataField: string | string [] = dataField;
     let formDataFieldString = dataField;
 
-    const isNestedDataField = dataField.indexOf('.') > 0;
-    if (isNestedDataField) {
+    const isNestedDataField = dataField && (Array.isArray(dataField) || dataField.indexOf('.') > 0);
+    if (isNestedDataField && dataField) {
       formDataField = dataField.split('.');
       formDataFieldString = formDataField.join('_');
     }
