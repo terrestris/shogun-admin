@@ -9,7 +9,7 @@ export default class TranslationUtil {
     const substring = '#i18n.';
 
     if (_isNil(i18n) || _isNil(key)) {
-      return {};
+      return key;
     }
 
     if (key && key.startsWith(substring)) {

@@ -332,8 +332,17 @@ export const GeneralEntityForm: React.FC<GeneralEntityFormProps> = ({
       dataField
     } = copyFieldCfg;
 
+    let formDataField: string | string [] = dataField;
+    let formDataFieldString = dataField;
+
+    const isNestedDataField = dataField && (Array.isArray(dataField) || dataField.indexOf('.') > 0);
+    if (isNestedDataField && dataField) {
+      formDataField = dataField.split('.');
+      formDataFieldString = formDataField.join('_');
+    }
+
     const formKey = `${generalEntityRootContext?.entityType}-${
-      form.getFieldValue('id')}-${dataField || component?.toLocaleLowerCase()}`;
+      form.getFieldValue('id')}-${formDataFieldString || component?.toLocaleLowerCase()}`;
 
     if (copyFieldCfg.component === 'JSONEditor') {
       // The JSONEditor keeps track of the value internally, but to apply the
@@ -343,11 +352,11 @@ export const GeneralEntityForm: React.FC<GeneralEntityFormProps> = ({
 
     return (
       <Form.Item
+        className={`cls-${formDataFieldString}`}
         key={formKey}
-        name={dataField}
-        className={`cls-${dataField}`}
+        name={formDataField}
         normalize={copyFieldCfg.component ? getNormalizeFn() : undefined}
-        label={copyFieldCfg.label || `Field: ${copyFieldCfg.dataField}`}
+        label={copyFieldCfg.label || `Field: ${formDataFieldString}`}
         {...formItemProps}
         {...copyFieldCfg.formItemProps}
       >
