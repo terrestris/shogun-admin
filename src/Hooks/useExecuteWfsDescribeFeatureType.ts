@@ -53,6 +53,10 @@ export const useExecuteWfsDescribeFeatureType = () => {
   const client = useSHOGunAPIClient();
 
   const executeWfsDescribeFeatureType = useCallback(async (layer: Layer) => {
+    if (layer.type !== 'WFS') {
+      return;
+    }
+
     let url = layer.sourceConfig.url;
 
     if (!url) {
