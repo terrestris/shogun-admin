@@ -19,6 +19,10 @@ module.exports = {
     '^.+\\.tsx?$': 'ts-jest'
   },
   moduleNameMapper: {
+    '^@geoblocks/ol-maplibre-layer$': '<rootDir>/node_modules/@geoblocks/ol-maplibre-layer/lib/index.js',
+    '^maplibre-gl$': '<rootDir>/test/__mocks__/maplibre-gl.js',
+    '^ol-mapbox-style$': '<rootDir>/node_modules/ol-mapbox-style/src/index.js',
+    '^maplibre-gl/dist/maplibre-gl-worker\\.mjs$': '<rootDir>/test/__mocks__/fileMock.js',
     '\\.(jpg|jpeg|png|gif|eot|otf|webp|svg|ttf|woff|woff2|mp4|webm|wav|mp3|m4a|aac|oga)$': '<rootDir>/test/__mocks__/fileMock.js',
     '\\.(css|less|scss)$': '<rootDir>/test/__mocks__/styleMock.js',
     'shogunApplicationConfig': '<rootDir>/assets/fallbackConfig.js'

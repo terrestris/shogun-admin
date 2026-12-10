@@ -10,6 +10,7 @@ import Logger from 'js-logger';
 import _get from 'lodash/get';
 import _isNil from 'lodash/isNil';
 import { setWorkerUrl } from 'maplibre-gl';
+import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs';
 import OlLayerImage from 'ol/layer/Image';
 import OlLayer from 'ol/layer/Layer';
 import OlLayerTile from 'ol/layer/Tile';
@@ -38,7 +39,7 @@ import MapComponent from './MapComponent/MapComponent';
 
 import 'maplibre-gl/dist/maplibre-gl.css';
 
-setWorkerUrl(new URL('maplibre-gl/dist/maplibre-gl-worker.mjs', import.meta.url).href);
+setWorkerUrl(workerUrl);
 
 function isWmsLayer(layer?: OlLayer): layer is OlLayerImage<OlSourceImageWMS> | OlLayerTile<OlSourceTileWMS> {
   if (_isNil(layer)) {
