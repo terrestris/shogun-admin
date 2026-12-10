@@ -1,3 +1,62 @@
+## [18.2.0](https://github.com/terrestris/shogun-admin/compare/v18.1.5...v18.2.0) (2026-12-10)
+
+### Dependencies
+
+* **deps:** update actions/setup-node digest to 8fccf15 ([#2149](https://github.com/terrestris/shogun-admin/issues/2149)) ([1ee0f99](https://github.com/terrestris/shogun-admin/commit/1ee0f99d6d054d349759f5d1554ccd8013e9161c))
+* **deps:** update babel monorepo to v7.29.16 ([#2145](https://github.com/terrestris/shogun-admin/issues/2145)) ([c25e3b7](https://github.com/terrestris/shogun-admin/commit/c25e3b7d063227557ad4e9f444f40c9eaa2e704c))
+* **deps:** update babel monorepo to v7.29.17 ([#2159](https://github.com/terrestris/shogun-admin/issues/2159)) ([166c5da](https://github.com/terrestris/shogun-admin/commit/166c5da9720d61ab1bd49874aaf8a7dace8ba524))
+* **deps:** update commitlint monorepo to v21.3.0 ([#2151](https://github.com/terrestris/shogun-admin/issues/2151)) ([43f5ef3](https://github.com/terrestris/shogun-admin/commit/43f5ef39ca46422ef132a7c2341135f0e520ffae))
+* **deps:** update dependency @axe-core/playwright to v4.14.1 ([#2137](https://github.com/terrestris/shogun-admin/issues/2137)) ([a7ceb8c](https://github.com/terrestris/shogun-admin/commit/a7ceb8ce36cb6b246dc0e1dfaa8d042b905d2f89))
+* **deps:** update dependency @module-federation/enhanced to v2.9.4 ([#2135](https://github.com/terrestris/shogun-admin/issues/2135)) ([d308cd7](https://github.com/terrestris/shogun-admin/commit/d308cd7f1a2e86c1b810d3ed522b0fae27534a09))
+* **deps:** update dependency @module-federation/enhanced to v2.9.5 ([#2153](https://github.com/terrestris/shogun-admin/issues/2153)) ([4124f09](https://github.com/terrestris/shogun-admin/commit/4124f09a62d10a97387f0c0124b6d12416c8ea8c))
+* **deps:** update dependency @module-federation/enhanced to v2.9.7 ([#2163](https://github.com/terrestris/shogun-admin/issues/2163)) ([0bb4900](https://github.com/terrestris/shogun-admin/commit/0bb490079a86d8b338a8b46244465b4ae69d500d))
+* **deps:** update dependency @playwright/test to v1.65.2 ([#2155](https://github.com/terrestris/shogun-admin/issues/2155)) ([c2ec0aa](https://github.com/terrestris/shogun-admin/commit/c2ec0aa60033c7e33a7ca17e393dc871c5739ee6))
+* **deps:** update dependency @reduxjs/toolkit to v2.15.0 ([#2127](https://github.com/terrestris/shogun-admin/issues/2127)) ([8caa756](https://github.com/terrestris/shogun-admin/commit/8caa75685fb823528c500ac614ef92fa6f3e54ac))
+* **deps:** update dependency @reduxjs/toolkit to v2.16.0 ([#2152](https://github.com/terrestris/shogun-admin/issues/2152)) ([08b3766](https://github.com/terrestris/shogun-admin/commit/08b3766af22feae518f46b32ef0a383f02b96ac8))
+* **deps:** update dependency @rspack/dev-server to v2.2.3 ([#2148](https://github.com/terrestris/shogun-admin/issues/2148)) ([d5a6842](https://github.com/terrestris/shogun-admin/commit/d5a6842df8a14bb4497d7b8ad20a056cfe3c5c35))
+* **deps:** update dependency @rspack/plugin-react-refresh to v2.0.4 ([#2161](https://github.com/terrestris/shogun-admin/issues/2161)) ([3ceb057](https://github.com/terrestris/shogun-admin/commit/3ceb057c668a3a2086c4d444f923d25f296e5ae7))
+* **deps:** update dependency @testing-library/jest-dom to v8 ([#2129](https://github.com/terrestris/shogun-admin/issues/2129)) ([d810306](https://github.com/terrestris/shogun-admin/commit/d810306fe49c24ec089bf6389241de19d0c09190))
+* **deps:** update dependency @testing-library/user-event to v14.6.13 ([#2128](https://github.com/terrestris/shogun-admin/issues/2128)) ([cd91a89](https://github.com/terrestris/shogun-admin/commit/cd91a89d78679465d1ecd2f22c1e0de57c11b221))
+* **deps:** update dependency @testing-library/user-event to v14.6.14 ([#2158](https://github.com/terrestris/shogun-admin/issues/2158)) ([3349bec](https://github.com/terrestris/shogun-admin/commit/3349bec3cc705bde4c8ee80ec3aab1f5e56b318d))
+* **deps:** update dependency @types/lodash to v4.17.28 ([#2144](https://github.com/terrestris/shogun-admin/issues/2144)) ([79434e1](https://github.com/terrestris/shogun-admin/commit/79434e1ce3dc6a7ff72d009a993b574b57ef8824))
+* **deps:** update dependency @types/node to v25.9.12 ([#2138](https://github.com/terrestris/shogun-admin/issues/2138)) ([852b533](https://github.com/terrestris/shogun-admin/commit/852b533264e72b5ae8cec9174004c82cf2a5951d))
+* **deps:** update dependency @types/react to v19.3.1 ([#2139](https://github.com/terrestris/shogun-admin/issues/2139)) ([a76497f](https://github.com/terrestris/shogun-admin/commit/a76497f71f958bac5fd0c415b8b968014f8f80a8))
+* **deps:** update dependency @types/react to v19.3.3 ([#2141](https://github.com/terrestris/shogun-admin/issues/2141)) ([eac6d3a](https://github.com/terrestris/shogun-admin/commit/eac6d3a32ed5372fdae5e28863ea710780619567))
+* **deps:** update dependency globals to v17.15.0 ([#2156](https://github.com/terrestris/shogun-admin/issues/2156)) ([a60d672](https://github.com/terrestris/shogun-admin/commit/a60d672807934168cf675cdb7071c6c3a6cf87e0))
+* **deps:** update dependency less-loader to v13.1.1 ([#2131](https://github.com/terrestris/shogun-admin/issues/2131)) ([331c139](https://github.com/terrestris/shogun-admin/commit/331c13934ae37819a0e1885cf6e9973794ee5f66))
+* **deps:** update dependency postcss-loader to v8.2.2 ([#2133](https://github.com/terrestris/shogun-admin/issues/2133)) ([4051e47](https://github.com/terrestris/shogun-admin/commit/4051e47696ee6d79c68a67b122d27a151479ca5e))
+* **deps:** update ghcr.io/nginx/nginx-unprivileged:1.31-alpine-perl docker digest to 1d93a4e ([#2142](https://github.com/terrestris/shogun-admin/issues/2142)) ([eead3ed](https://github.com/terrestris/shogun-admin/commit/eead3eddddb568b808a352113e224bcc835203c7))
+* **deps:** update ghcr.io/nginx/nginx-unprivileged:1.31-alpine-perl docker digest to 98e51d5 ([#2130](https://github.com/terrestris/shogun-admin/issues/2130)) ([094a9ab](https://github.com/terrestris/shogun-admin/commit/094a9ab37c10e0dbda122f8e84ca6df2fde1c8ca))
+* **deps:** update ghcr.io/nginx/nginx-unprivileged:1.31-alpine-perl docker digest to d6247c3 ([ffd223d](https://github.com/terrestris/shogun-admin/commit/ffd223d4e99afc7e1f18f5facbb359468e93a37b))
+* **deps:** update ghcr.io/nginx/nginx-unprivileged:1.31-alpine-perl docker digest to f1428cd ([#2166](https://github.com/terrestris/shogun-admin/issues/2166)) ([be246d4](https://github.com/terrestris/shogun-admin/commit/be246d41541c58a2fcdfcdc56683440d820c7094))
+* **deps:** update mcr.microsoft.com/playwright docker tag to v1.65.2 ([#2150](https://github.com/terrestris/shogun-admin/issues/2150)) ([3d07a53](https://github.com/terrestris/shogun-admin/commit/3d07a53b6eb462825a0fd55062cbed35ad2068d1))
+* **deps:** update mishakav/jest-coverage-comment digest to 427d714 ([#2147](https://github.com/terrestris/shogun-admin/issues/2147)) ([7f0af6e](https://github.com/terrestris/shogun-admin/commit/7f0af6e40e5667388cbd6f55c7fdc338312a7011))
+* **deps:** update node.js to 0b01959 ([#2167](https://github.com/terrestris/shogun-admin/issues/2167)) ([3ab5a5c](https://github.com/terrestris/shogun-admin/commit/3ab5a5cdcd2642b00f5a2fd7ba880ddf66e5e4e6))
+* **deps:** update node.js to c20202e ([#2157](https://github.com/terrestris/shogun-admin/issues/2157)) ([9073336](https://github.com/terrestris/shogun-admin/commit/9073336eca308760e9a0796971445753595d91c0))
+* **deps:** update node.js to da569d4 ([#2146](https://github.com/terrestris/shogun-admin/issues/2146)) ([99f80dd](https://github.com/terrestris/shogun-admin/commit/99f80dd148346e058950652885f938c8e6b8b189))
+* **deps:** update rspack monorepo to v2.3.4 ([#2136](https://github.com/terrestris/shogun-admin/issues/2136)) ([2c2820c](https://github.com/terrestris/shogun-admin/commit/2c2820cbc231e7971a95a7ff7274a4d8c5152b27))
+* **deps:** update rspack monorepo to v2.3.5 ([#2154](https://github.com/terrestris/shogun-admin/issues/2154)) ([6dd8396](https://github.com/terrestris/shogun-admin/commit/6dd8396d9a6e053926bdcac745e34e9c2bec19e0))
+* **deps:** update rspack monorepo to v2.3.6 ([#2160](https://github.com/terrestris/shogun-admin/issues/2160)) ([7bc6a97](https://github.com/terrestris/shogun-admin/commit/7bc6a976137c2bd9e3478b8d08394aac8582d8d0))
+* **deps:** update sonarsource/sonarqube-scan-action action to v8.5.1 ([#2132](https://github.com/terrestris/shogun-admin/issues/2132)) ([cb7df07](https://github.com/terrestris/shogun-admin/commit/cb7df079979a2d2af269c3c898299978860dead0))
+* **deps:** update typescript-eslint monorepo to v8.74.0 ([#2134](https://github.com/terrestris/shogun-admin/issues/2134)) ([c8ab554](https://github.com/terrestris/shogun-admin/commit/c8ab5540f7248700b0b5b6e0ef9c1d649133d1d0))
+
+### Features
+
+* add support for mapbox vectorlayers in previews ([d45d484](https://github.com/terrestris/shogun-admin/commit/d45d48454792bd5ca77c13495b3abefa31043588))
+
+### Bugfixes
+
+* avoid requesting 'describefeaturetype' for non WFS layers ([4f38113](https://github.com/terrestris/shogun-admin/commit/4f381131f0d928d720c1e4a17a9af92a54a25b7f))
+* configuration of react-refresh-plugin ([52929a3](https://github.com/terrestris/shogun-admin/commit/52929a3298e599e30c11b753a17073c9c96697c5))
+* **deps:** update dependency @terrestris/shogun-util to v10.13.2 ([#2119](https://github.com/terrestris/shogun-admin/issues/2119)) ([5a8cb1a](https://github.com/terrestris/shogun-admin/commit/5a8cb1a762df0083c00cb1177fddadcea730a125))
+* **deps:** update dependency @uiw/react-md-editor to v4.2.4 ([#2124](https://github.com/terrestris/shogun-admin/issues/2124)) ([60f065f](https://github.com/terrestris/shogun-admin/commit/60f065f042353565932529a672946256443e0401))
+* **deps:** update dependency @uiw/react-md-editor to v4.2.6 ([#2143](https://github.com/terrestris/shogun-admin/issues/2143)) ([242a0e0](https://github.com/terrestris/shogun-admin/commit/242a0e091c42078bba344c3a8bb136ea6a9cea9b))
+* **deps:** update dependency i18next-browser-languagedetector to v8.3.1 ([#2121](https://github.com/terrestris/shogun-admin/issues/2121)) ([521eeb0](https://github.com/terrestris/shogun-admin/commit/521eeb0b1fb0160dc16cbd7db054903bf2285069))
+* **deps:** update dependency js-md5 to v0.11.0 ([#2125](https://github.com/terrestris/shogun-admin/issues/2125)) ([5b332f7](https://github.com/terrestris/shogun-admin/commit/5b332f7f737e9c9a511c52f6eeba6b744f093227))
+* **deps:** update dependency react-router to v7.18.6 ([#2126](https://github.com/terrestris/shogun-admin/issues/2126)) ([405a5cf](https://github.com/terrestris/shogun-admin/commit/405a5cf1115fb789dc2239ee34b9f8fce31372e7))
+* **deps:** update dependency react-router to v7.18.7 ([#2140](https://github.com/terrestris/shogun-admin/issues/2140)) ([16decc4](https://github.com/terrestris/shogun-admin/commit/16decc48374126dace055f8d58064bd3eae47955))
+* worker loading for jest ([e452bcc](https://github.com/terrestris/shogun-admin/commit/e452bccd88c948f04975d72bc7cd16cf5656b4fe))
+
 ## [18.1.5](https://github.com/terrestris/shogun-admin/compare/v18.1.4...v18.1.5) (2026-11-20)
 
 ### Dependencies
