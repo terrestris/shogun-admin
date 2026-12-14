@@ -10,7 +10,7 @@ RUN npm ci
 RUN npm run build
 
 # production environment
-FROM ghcr.io/nginx/nginx-unprivileged:1.31-alpine-perl@sha256:f1428cd7ab5fba518b426a446c04439e9a6fba07036d3a061ae7fb219bf352d4 AS app
+FROM ghcr.io/nginx/nginx-unprivileged:1.31-alpine-perl@sha256:91fb62fada22a9b049d415459b7314bcfc2d2583826c0939cd53c351feef74cf AS app
 ENV SHOGUN_ADMIN_HOST=shogun-admin
 
 ARG GIT_COMMIT
