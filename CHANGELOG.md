@@ -1,3 +1,75 @@
+## [18.3.0](https://github.com/terrestris/shogun-admin/compare/v18.2.0...v18.3.0) (2026-12-23)
+
+### Dependencies
+
+* bump shogun-util to 10.12.0 ([d60ac1a](https://github.com/terrestris/shogun-admin/commit/d60ac1a8e02281adedd1df892f876e16825dec2e))
+* **deps:** update babel monorepo to v7.29.20 ([#2187](https://github.com/terrestris/shogun-admin/issues/2187)) ([c5d51dd](https://github.com/terrestris/shogun-admin/commit/c5d51ddbcdf7cff0adfcca2826c30f27db9e4ae1))
+* **deps:** update dependency @babel/core to v7.29.19 ([#2179](https://github.com/terrestris/shogun-admin/issues/2179)) ([3f3e41f](https://github.com/terrestris/shogun-admin/commit/3f3e41fa30b587ab131146e1881f8da7a6810c69))
+* **deps:** update dependency @babel/core to v7.29.21 ([#2194](https://github.com/terrestris/shogun-admin/issues/2194)) ([ce0b2ab](https://github.com/terrestris/shogun-admin/commit/ce0b2abfade5b62358ed25630fe97fae5a966000))
+* **deps:** update dependency @playwright/test to v1.66.0 ([#2177](https://github.com/terrestris/shogun-admin/issues/2177)) ([2801879](https://github.com/terrestris/shogun-admin/commit/2801879a159c847328abf4b20e5be24754ad3b3c))
+* **deps:** update dependency @playwright/test to v1.66.1 ([#2190](https://github.com/terrestris/shogun-admin/issues/2190)) ([d3add96](https://github.com/terrestris/shogun-admin/commit/d3add96232b128230df2ebb830034abb4037dc26))
+* **deps:** update dependency @testing-library/user-event to v14.6.15 ([#2174](https://github.com/terrestris/shogun-admin/issues/2174)) ([db003b1](https://github.com/terrestris/shogun-admin/commit/db003b142e36a05316f9f4dddc8bb4f3f2c3c743))
+* **deps:** update dependency @types/node to v25.9.13 ([#2175](https://github.com/terrestris/shogun-admin/issues/2175)) ([ff2d0b8](https://github.com/terrestris/shogun-admin/commit/ff2d0b8b6c33053e0fdcdbba3975e39cd9a7e5d4))
+* **deps:** update dependency @types/react to v19.3.4 ([#2184](https://github.com/terrestris/shogun-admin/issues/2184)) ([bf72072](https://github.com/terrestris/shogun-admin/commit/bf7207209dfe2dc6ed6d3acb8984d4ab75b37eef))
+* **deps:** update dependency dotenv to v18 ([ea45f21](https://github.com/terrestris/shogun-admin/commit/ea45f210a8d20898dd142a3bd40a3568b8ccdc00))
+* **deps:** update dependency less-loader to v13.1.2 ([#2170](https://github.com/terrestris/shogun-admin/issues/2170)) ([b69bb38](https://github.com/terrestris/shogun-admin/commit/b69bb38e3a1c73d99697990e67e4cb1f1bc3e928))
+* **deps:** update dependency less-loader to v13.1.3 ([#2193](https://github.com/terrestris/shogun-admin/issues/2193)) ([ee6f71a](https://github.com/terrestris/shogun-admin/commit/ee6f71a3728966f484eed96df29d72cb5710c6f1))
+* **deps:** update dependency maplibre-gl to v6.22.0 ([#2176](https://github.com/terrestris/shogun-admin/issues/2176)) ([9f4e66a](https://github.com/terrestris/shogun-admin/commit/9f4e66a2db827a47c29985c717bde98ac76d1cee))
+* **deps:** update dependency maplibre-gl to v6.23.0 ([505824e](https://github.com/terrestris/shogun-admin/commit/505824e0e4517453b143ce2dd1d71c1864e6df05))
+* **deps:** update dependency react-redux to v9.3.2 ([#2196](https://github.com/terrestris/shogun-admin/issues/2196)) ([fae615d](https://github.com/terrestris/shogun-admin/commit/fae615d95eaf6bfd9a87aaf247846847f0e44d6a))
+* **deps:** update dependency rimraf to v6.1.5 ([#2180](https://github.com/terrestris/shogun-admin/issues/2180)) ([7bddfdd](https://github.com/terrestris/shogun-admin/commit/7bddfddf72a937e65322a941a689402551076672))
+* **deps:** update ghcr.io/nginx/nginx-unprivileged:1.31-alpine-perl docker digest to 91fb62f ([#2178](https://github.com/terrestris/shogun-admin/issues/2178)) ([ad78b65](https://github.com/terrestris/shogun-admin/commit/ad78b652d9a016a2c5b19060768e94d2c46e0088))
+* **deps:** update ghcr.io/nginx/nginx-unprivileged:1.31-alpine-perl docker digest to 9f5d28f ([#2191](https://github.com/terrestris/shogun-admin/issues/2191)) ([21bf221](https://github.com/terrestris/shogun-admin/commit/21bf221d7cd2d9ea0ac12f1389b8b7593155fab7))
+* **deps:** update mcr.microsoft.com/playwright docker tag to v1.66.0 ([#2171](https://github.com/terrestris/shogun-admin/issues/2171)) ([9e968eb](https://github.com/terrestris/shogun-admin/commit/9e968eba55d13714a1cf8fb9127a09910a026a35))
+* **deps:** update mcr.microsoft.com/playwright docker tag to v1.66.1 ([#2186](https://github.com/terrestris/shogun-admin/issues/2186)) ([a28b1f5](https://github.com/terrestris/shogun-admin/commit/a28b1f5b080fcbfb9efd5dcc8a3fe89b39f3574e))
+* **deps:** update node.js to deb5d66 ([#2181](https://github.com/terrestris/shogun-admin/issues/2181)) ([25fdf23](https://github.com/terrestris/shogun-admin/commit/25fdf230a4498a4877732ed9e91da000fc18947b))
+* **deps:** update rspack monorepo to v2.3.7 ([#2173](https://github.com/terrestris/shogun-admin/issues/2173)) ([c197d46](https://github.com/terrestris/shogun-admin/commit/c197d4609cea7104be5c5c001ade47b3daf0c5c7))
+* **deps:** update sonarsource/sonarqube-scan-action action to v9 ([d55d498](https://github.com/terrestris/shogun-admin/commit/d55d49886582a5e6edd5ea612e342d8def5a8869))
+* **deps:** update typescript-eslint monorepo to v8.75.0 ([#2172](https://github.com/terrestris/shogun-admin/issues/2172)) ([6279a12](https://github.com/terrestris/shogun-admin/commit/6279a12a3ecacb1ef4e1b5f752f6cfd1480780ed))
+* **deps:** update typescript-eslint monorepo to v8.76.0 ([#2185](https://github.com/terrestris/shogun-admin/issues/2185)) ([f9b079e](https://github.com/terrestris/shogun-admin/commit/f9b079efcc1f6c2196f04347239b18b9f4df8ace))
+* disable lazy compilation ([98d9840](https://github.com/terrestris/shogun-admin/commit/98d9840745fc50197f542d0786bd3a2836023184))
+* merge branch 'main' into next ([9639eea](https://github.com/terrestris/shogun-admin/commit/9639eeaa63e04f7844035a15602e0da7a1847c06))
+* merge current main to next ([6286217](https://github.com/terrestris/shogun-admin/commit/62862179b743b42b4ac492bbb01be63f861b159c))
+* **release:** 17.1.1-next.1 [skip ci] ([ed7f154](https://github.com/terrestris/shogun-admin/commit/ed7f154c29134a2909c25aff06c4215003c9e354))
+* **release:** 18.0.3-next.1 [skip ci] ([91b9835](https://github.com/terrestris/shogun-admin/commit/91b9835e5ad2ce86962f5748675e0ac6896e26e9))
+* **release:** 18.1.0-next.1 [skip ci] ([7f24710](https://github.com/terrestris/shogun-admin/commit/7f24710a76a61cb2132b8aebc2439c7427177647))
+* **release:** 18.1.0-next.2 [skip ci] ([218a380](https://github.com/terrestris/shogun-admin/commit/218a380c5708b12fc25167b1c3405305c479dd64))
+* **release:** 18.1.0-next.3 [skip ci] ([372fd93](https://github.com/terrestris/shogun-admin/commit/372fd9339148fa5621c6161f74a57a4bfe5050ac))
+* **release:** 18.1.0-next.4 [skip ci] ([9b9e229](https://github.com/terrestris/shogun-admin/commit/9b9e229631ef5cad0a474d1e2c3ab43a17dbc091))
+* **release:** 18.1.0-next.5 [skip ci] ([47ea8be](https://github.com/terrestris/shogun-admin/commit/47ea8bea538a7651603fcdae01713bdd5f58a44c))
+* reset version ([1279b25](https://github.com/terrestris/shogun-admin/commit/1279b2592c7caf571182d54da126c2978b487f3e))
+* udpate package lock file ([2207287](https://github.com/terrestris/shogun-admin/commit/22072877f388073a3f44650b00afc0eefbc7e79e))
+
+### Changes in configuration
+
+* add script to build lib files ([654c09d](https://github.com/terrestris/shogun-admin/commit/654c09d5077ca83bbd3a8cb64c3b96e91ed0076f))
+* run lib creation before release/deployment ([b13d864](https://github.com/terrestris/shogun-admin/commit/b13d864bf20ef0b0fb2d0a1f7f50df5d626fc25a))
+
+### Features
+
+* add support for plugins in form component ([9647c62](https://github.com/terrestris/shogun-admin/commit/9647c62acbb0e55b07132ad19212201ca371fd7d))
+* adds proj4j and include in exposed shared libraries for module federation ([fd9578b](https://github.com/terrestris/shogun-admin/commit/fd9578b0959a23bd41984b1c8039d45ddd2877b5))
+* apply client to plugin components ([012451e](https://github.com/terrestris/shogun-admin/commit/012451ee68a2d30b1ff61844dc0e6c637fc09971))
+* increase default page size for findAll ([a14fbd7](https://github.com/terrestris/shogun-admin/commit/a14fbd788a344513435dd6bcd5ae954250703556))
+* support nested datafields in entity form and entity table ([c67ba91](https://github.com/terrestris/shogun-admin/commit/c67ba9171f8c7f59d58d3abed18aaa552da46502))
+
+### Bugfixes
+
+* adds missing null check for datafield ([2e00d69](https://github.com/terrestris/shogun-admin/commit/2e00d69c2683a6028b7462dcb01c170215d44ebd))
+* apply component name to form key ([2abd45b](https://github.com/terrestris/shogun-admin/commit/2abd45be4a0deaf2cdce158a0e532067905064ee))
+* **deps:** update dependency @uiw/react-md-editor to v4.2.7 ([#2182](https://github.com/terrestris/shogun-admin/issues/2182)) ([da15119](https://github.com/terrestris/shogun-admin/commit/da1511961e6c786a0a11bac3ba75d96ce7b5b69c))
+* **deps:** update dependency i18next-browser-languagedetector to v8.3.2 ([#2195](https://github.com/terrestris/shogun-admin/issues/2195)) ([98265d3](https://github.com/terrestris/shogun-admin/commit/98265d30b4ee9293854998e730a2e434b7935aeb))
+* **deps:** update dependency ol-mapbox-style to v13.11.0 ([#1777](https://github.com/terrestris/shogun-admin/issues/1777)) ([6d33c7f](https://github.com/terrestris/shogun-admin/commit/6d33c7f3a303ac5b791b5739b1614ebdf8227b58))
+* **deps:** update dependency react-router to v7.18.8 ([#2189](https://github.com/terrestris/shogun-admin/issues/2189)) ([f970589](https://github.com/terrestris/shogun-admin/commit/f970589c25750430a5fc1a63815127e1ad2b413a))
+* determination of current value based on initial value ([1d36057](https://github.com/terrestris/shogun-admin/commit/1d36057092430563d1d9abb203a3991318e1c911))
+* **docker:** fix hadolint issues ([ec1e401](https://github.com/terrestris/shogun-admin/commit/ec1e401e56fc170432d0dda650df184c0b7a5798))
+* downgrade @rspack/plugin-react-refresh to resolve compatability issues ([a6ef570](https://github.com/terrestris/shogun-admin/commit/a6ef5701a1b2fb2deeef569fda93fb0687621b6c))
+* **i18n:** bump i18next to v27 ([f173ecf](https://github.com/terrestris/shogun-admin/commit/f173ecf47da4eefebc37e174b00d2e2f3c9ff27f))
+* rename to layerSuggestionListBatchSize ([19622b3](https://github.com/terrestris/shogun-admin/commit/19622b3a5a7587ef936a40754ee3642ff8e8a24d))
+* tests of JSONEditor and update package-lock.json ([e7112c4](https://github.com/terrestris/shogun-admin/commit/e7112c42f52668268519855cf3809222ff693384))
+* use array index instead of unique id for form key ([0b293f7](https://github.com/terrestris/shogun-admin/commit/0b293f7a1ecb6e4c440139bfaf5c0036742523bb))
+* use different keys for form components ([9069bef](https://github.com/terrestris/shogun-admin/commit/9069befbc76fe17847837fc43cb47947d5be5fa3))
+
 ## [18.2.0](https://github.com/terrestris/shogun-admin/compare/v18.1.5...v18.2.0) (2026-12-10)
 
 ### Dependencies
