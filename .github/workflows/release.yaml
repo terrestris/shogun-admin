@@ -34,6 +34,8 @@ jobs:
         run: npm audit signatures
       - name: Build project 🏗
         run: npm run build
+      - name: Build (lib) artifacts 🏗️
+        run: node buildLib.mjs
       - name: Semantic Release 🚀
         id: semantic
         env:
