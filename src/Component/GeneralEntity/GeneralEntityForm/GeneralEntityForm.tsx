@@ -314,7 +314,7 @@ export const GeneralEntityForm: React.FC<GeneralEntityFormProps> = ({
    * @param fieldCfg The FieldConfig
    * @returns An antd FormItem
    */
-  const createFormItem = (fieldCfg: FieldConfig, index: number): React.ReactNode => {
+  const createFormItem = (fieldCfg: FieldConfig): React.ReactNode => {
     const copyFieldCfg = _cloneDeep(fieldCfg);
     copyFieldCfg.label = TranslationUtil.getTranslationFromConfig(fieldCfg.label as string, i18n);
     let field: React.ReactNode;
@@ -347,12 +347,18 @@ export const GeneralEntityForm: React.FC<GeneralEntityFormProps> = ({
       formItemProps.valuePropName = 'checked';
     }
 
-    let formKey = `${generalEntityRootContext?.entityType}-${
-      form.getFieldValue('id')}-${copyFieldCfg.dataField || copyFieldCfg.component?.toLocaleLowerCase()}-${index}`;
+    let formDataField: string | string [] = copyFieldCfg?.dataField;
+    let formDataFieldString = copyFieldCfg?.dataField;
 
-    if (copyFieldCfg.component) {
-      formKey += `-${copyFieldCfg.component.toLocaleLowerCase()}`;
+    const isNestedDataField = copyFieldCfg?.dataField &&
+      (Array.isArray(copyFieldCfg?.dataField) || copyFieldCfg?.dataField.indexOf('.') > 0);
+    if (isNestedDataField && copyFieldCfg?.dataField) {
+      formDataField = copyFieldCfg?.dataField.split('.');
+      formDataFieldString = formDataField.join('_');
     }
+
+    const formKey = `${generalEntityRootContext?.entityType}-${
+      form.getFieldValue('id')}-${formDataFieldString || copyFieldCfg.component?.toLocaleLowerCase()}`;
 
     if (copyFieldCfg.component === 'JSONEditor') {
       // The JSONEditor keeps track of the value internally, but to apply the
@@ -362,11 +368,11 @@ export const GeneralEntityForm: React.FC<GeneralEntityFormProps> = ({
 
     return (
       <Form.Item
+        className={`cls-${formDataFieldString}`}
         key={formKey}
-        name={copyFieldCfg.dataField}
-        className={`cls-${copyFieldCfg.dataField}`}
+        name={formDataField}
         normalize={copyFieldCfg.component ? getNormalizeFn() : undefined}
-        label={copyFieldCfg.label || `Field: ${copyFieldCfg.dataField}`}
+        label={copyFieldCfg.label || `Field: ${formDataFieldString}`}
         {...formItemProps}
         {...copyFieldCfg.formItemProps}
       >

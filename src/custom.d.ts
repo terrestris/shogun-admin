@@ -2,6 +2,11 @@ declare module '*.png';
 declare module '*.svg';
 declare module '*.gif';
 
+declare module 'maplibre-gl/dist/maplibre-gl-worker.mjs' {
+  const workerUrl: string;
+  export default workerUrl;
+}
+
 type Scope = unknown;
 type Factory = () => any;
 // eslint-disable-next-line @typescript-eslint/naming-convention, camelcase, no-underscore-dangle
