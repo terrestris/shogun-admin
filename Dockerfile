@@ -6,8 +6,8 @@ RUN apk update && apk upgrade --no-cache
 WORKDIR /app
 
 COPY . .
-RUN npm ci
-RUN npm run build
+RUN npm ci && \
+    npm run build
 
 # production environment
 FROM ghcr.io/nginx/nginx-unprivileged:1.31-alpine-perl@sha256:9f5d28f6f6faaf520d23c9945e2f98ca117e6c9eba3ebb5ed44aa7fd97c45f18 AS app
@@ -31,4 +31,4 @@ LABEL org.opencontainers.image.licenses="Apache License"
 LABEL org.opencontainers.image.revision=$GIT_COMMIT
 LABEL org.opencontainers.image.version=$APP_VERSION
 
-HEALTHCHECK --timeout=5s --start-period=5s --retries=3 CMD curl -f http://localhost:8080/health || exit 1
+HEALTHCHECK --timeout=5s --start-period=5s --retries=3 CMD ["curl", "-f", "http://localhost:8080/health"]
