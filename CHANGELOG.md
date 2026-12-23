@@ -1,3 +1,11 @@
+## [18.3.1](https://github.com/terrestris/shogun-admin/compare/v18.3.0...v18.3.1) (2026-12-23)
+
+### Bugfixes
+
+* **build:** add typings to final build as well ([dba2f97](https://github.com/terrestris/shogun-admin/commit/dba2f97b3a154fe3944e043593e908ec8fdd3239))
+* **deps:** update dependency maplibre-gl to v6.23.0 ([#2205](https://github.com/terrestris/shogun-admin/issues/2205)) ([80d13da](https://github.com/terrestris/shogun-admin/commit/80d13dad83dc8275b4bad7d667e8e0a5d24bcd23))
+* **deps:** update dependency proj4 to v2.23.0 ([4e152f5](https://github.com/terrestris/shogun-admin/commit/4e152f5a31f275a1a47ebbd5e4106b16f7eb03db))
+
 ## [18.3.0](https://github.com/terrestris/shogun-admin/compare/v18.2.0...v18.3.0) (2026-12-23)
 
 ### Dependencies
