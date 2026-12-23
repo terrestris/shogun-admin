@@ -36,7 +36,15 @@ module.exports = {
   },
   module: {
     rules: [{
+      test: /maplibre-gl-worker\.mjs$/,
+      type: 'asset/resource',
+      generator: {
+        // Use .js so servers without an .mjs MIME mapping serve JavaScript.
+        filename: '[name].[contenthash].js'
+      }
+    }, {
       test: /\.m?js/,
+      exclude: /maplibre-gl-worker\.mjs$/,
       type: 'javascript/auto',
       resolve: {
         fullySpecified: false

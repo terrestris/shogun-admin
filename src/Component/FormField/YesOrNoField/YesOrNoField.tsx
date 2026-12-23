@@ -9,11 +9,13 @@ import {
 } from 'react-i18next';
 
 export interface YesOrNoFieldProps {
-  value?: boolean;
+  iconsOnly?: boolean;
   showIcons?: boolean;
+  value?: boolean;
 }
 
 const YesOrNoField: React.FC<YesOrNoFieldProps> = ({
+  iconsOnly = false,
   showIcons = true,
   value
 }) => {
@@ -21,6 +23,14 @@ const YesOrNoField: React.FC<YesOrNoFieldProps> = ({
   const {
     t
   } = useTranslation();
+
+  if (iconsOnly) {
+    const label = value ? t('YesOrNoField.yes') : t('YesOrNoField.no');
+
+    return value ?
+      <CheckOutlined aria-label={label} title={label} /> :
+      <CloseOutlined aria-label={label} title={label} />;
+  }
 
   return (
     value ? (

@@ -98,7 +98,7 @@ const App: React.FC = () => {
     const propNames: string[] = [];
     if (layerSuggestionList && layerId) {
       const layer = layerSuggestionList.filter(item => item.id === layerId)[0];
-      if (layer) {
+      if (layer?.type === 'WFS') {
         try {
           response = await executeWfsDescribeFeatureType(layer);
           if (response !== undefined) {

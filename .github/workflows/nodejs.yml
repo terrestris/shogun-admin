@@ -18,7 +18,7 @@ jobs:
           git checkout -b main origin/main
           git checkout -
       - name: Setup Node.js 24 🧮
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 24
       - name: Cache Node.js modules 💾
@@ -80,7 +80,7 @@ jobs:
           fi
 
       - name: Jest Coverage Comment 💬
-        uses: MishaKav/jest-coverage-comment@f60ef1424e21d4c96b96db6308591f91f2bf4f60 # main
+        uses: MishaKav/jest-coverage-comment@427d714a2f6804b81952684c3395b50af3abf654 # main
         with:
           hide-comment: false
           create-new-comment: false
