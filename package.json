@@ -41,7 +41,7 @@
     "@ant-design/icons": "6.3.4",
     "@ant-design/pro-components": "2.8.10",
     "@ant-design/v5-patch-for-react-19": "1.0.3",
-    "@casualbot/jest-sonar-reporter": "2.7.1",
+    "@casualbot/jest-sonar-reporter": "2.8.0",
     "@geoblocks/ol-maplibre-layer": "^2.0.0",
     "@monaco-editor/react": "4.7.0",
     "@terrestris/base-util": "4.0.2",
